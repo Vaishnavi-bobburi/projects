@@ -108,8 +108,11 @@ messages (collection)
 
 ### 1. Clone Repository
 
-git clone https://github.com/your-username/your-repo-name.git
-cd your-repo-name
+### 1. Clone Repository
+
+git clone https://github.com/Vaishnavi-bobburi/Intra-College-web-Communication-with-real-time-chat.git
+cd Intra-College-web-Communication-with-real-time-chat
+
 
 ### 2. Firebase Setup
 
