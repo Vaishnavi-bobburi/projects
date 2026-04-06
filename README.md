@@ -161,8 +161,8 @@ firebase deploy
 
 ## 👨‍💻 Contributors
 
-* Vaishnavi
-* Team Members
+* Vaishnavi bobburi
+  
 
 ---
 
